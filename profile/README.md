@@ -25,4 +25,4 @@ cd myapp
 npm run dev
 ```
 
-Everything lives in one repository: [qpqjs/quidproquo](https://github.com/qpqjs/quidproquo). Found a security problem? See the [security policy](https://github.com/qpqjs/quidproquo/security/policy).
+Everything lives in one repository: [qpqjs/quidproquo](https://github.com/qpqjs/quidproquo).
